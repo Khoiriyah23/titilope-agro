@@ -7,7 +7,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/cart")({
-  head: () => ({ meta: [{ title: "Your Cart — Garri & Grain Co." }, { name: "description", content: "Review your garri order and check out." }] }),
+  head: () => ({ meta: [{ title: "Your Cart — Titlope." }, { name: "description", content: "Review your garri order and check out." }] }),
   component: CartPage,
 });
 

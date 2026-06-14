@@ -14,7 +14,7 @@ export function SiteHeader() {
             <Wheat className="h-5 w-5" />
           </span>
           <span className="font-display text-xl font-semibold tracking-tight">
-            Garri & Grain Co.
+            Ttilope
           </span>
         </Link>
         <nav className="hidden items-center gap-7 md:flex">

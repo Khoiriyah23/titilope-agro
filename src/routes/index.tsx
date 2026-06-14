@@ -7,9 +7,9 @@ import { useProducts } from "@/lib/useProducts";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Garri & Grain Co. — Farm-Direct Garri, Nationwide Delivery" },
+      { title: "Titlope — Farm-Direct Garri, Nationwide Delivery" },
       { name: "description", content: "Premium Nigerian garri — Ijebu, Ibadan, white and yellow. Retail packs and 25kg/50kg wholesale bags with nationwide delivery." },
-      { property: "og:title", content: "Garri & Grain Co." },
+      { property: "og:title", content: "Titlope" },
       { property: "og:description", content: "Premium Nigerian garri — retail and wholesale. Farm-direct, nationwide delivery." },
       { property: "og:image", content: heroImg },
     ],

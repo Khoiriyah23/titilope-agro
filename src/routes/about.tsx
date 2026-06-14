@@ -4,9 +4,9 @@ import heroImg from "@/assets/hero-garri.jpg";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "Our Story — Garri & Grain Co." },
-      { name: "description", content: "From one small fryer in Ijebu-Ode to a network of 200+ farmers across Nigeria. The story of Garri & Grain Co." },
-      { property: "og:title", content: "Our Story — Garri & Grain Co." },
+      { title: "Our Story — Titilope" },
+      { name: "description", content: "From one small fryer in Ijebu-Ode to a network of 200+ farmers across Nigeria. The story of Titilope" },
+      { property: "og:title", content: "Our Story — Titilope" },
       { property: "og:description", content: "From one small fryer in Ijebu-Ode to a network of 200+ farmers across Nigeria." },
       { property: "og:image", content: heroImg },
     ],

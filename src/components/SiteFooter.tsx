@@ -10,7 +10,7 @@ export function SiteFooter() {
             <span className="flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-secondary-foreground">
               <Wheat className="h-5 w-5" />
             </span>
-            <span className="font-display text-lg font-semibold">Garri & Grain Co.</span>
+            <span className="font-display text-lg font-semibold">Titlope.</span>
           </div>
           <p className="mt-3 text-sm opacity-75">
             Farm-direct cassava products. Delivered fresh nationwide.
@@ -43,7 +43,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-white/10 py-5 text-center text-xs opacity-60">
-        © {new Date().getFullYear()} Garri & Grain Co. From the cassava belt to your kitchen.
+        © {new Date().getFullYear()} Ttilope. From the cassava belt to your kitchen.
       </div>
     </footer>
   );

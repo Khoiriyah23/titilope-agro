@@ -7,9 +7,9 @@ import { supabase } from "@/integrations/supabase/client";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Us — Garri & Grain Co." },
+      { title: "Contact Us —Ttilope" },
       { name: "description", content: "Reach us by WhatsApp, phone, or email. Visit our packing facility at Mile 12, Lagos." },
-      { property: "og:title", content: "Contact — Garri & Grain Co." },
+      { property: "og:title", content: "Contact —Ttilope" },
       { property: "og:description", content: "Reach us by WhatsApp, phone, or email." },
     ],
   }),

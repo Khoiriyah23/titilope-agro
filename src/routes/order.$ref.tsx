@@ -7,7 +7,7 @@ import { formatNaira } from "@/lib/products";
 
 export const Route = createFileRoute("/order/$ref")({
   head: () => ({
-    meta: [{ title: "Order confirmed — Garri & Grain Co." }],
+    meta: [{ title: "Order confirmed — Titlope" }],
   }),
   component: OrderPage,
 });

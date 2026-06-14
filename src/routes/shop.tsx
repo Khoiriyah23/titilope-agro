@@ -7,7 +7,7 @@ import { useProducts } from "@/lib/useProducts";
 export const Route = createFileRoute("/shop")({
   head: () => ({
     meta: [
-      { title: "Shop Garri — Retail & Bulk | Garri & Grain Co." },
+      { title: "Shop Garri — Retail & Bulk | Ttilope." },
       { name: "description", content: "Browse all our garri varieties. Filter by retail (1–5kg) or wholesale bulk (25kg+) sizes. Nationwide delivery." },
       { property: "og:title", content: "Shop Garri — Retail & Bulk" },
       { property: "og:description", content: "Browse all garri varieties. Retail and wholesale bulk sizes." },

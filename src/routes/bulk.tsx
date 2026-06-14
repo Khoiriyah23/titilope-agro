@@ -7,7 +7,7 @@ import { supabase } from "@/integrations/supabase/client";
 export const Route = createFileRoute("/bulk")({
   head: () => ({
     meta: [
-      { title: "Bulk & Wholesale Garri Orders — Garri & Grain Co." },
+      { title: "Bulk & Wholesale Garri Orders — Ttilope." },
       { name: "description", content: "Request wholesale pricing on 25kg, 50kg, and pallet quantities of garri." },
       { property: "og:title", content: "Bulk & Wholesale Garri" },
       { property: "og:description", content: "Request wholesale pricing on bulk garri orders." },
